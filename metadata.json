@@ -1,0 +1,6 @@
+{
+  "name": "Доктор Бочаров — Челюстно-лицевой хирург",
+  "description": "Хирургическая стоматология, дентальная имплантация и тотальное восстановление зубов All-on-4 и All-on-6. Доктор Бочаров Максим Викторович.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
